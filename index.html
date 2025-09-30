@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaishnavi Medical</title>
+  <style>
+    /* Reset default margin and padding */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+
+    nav {
+      background: linear-gradient(90deg, #2193b0 0%, #6dd5ed 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 80px;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    nav h1 {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .in {
+      background: white;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 20px;
+      width: 400px;
+      font-size: 16px;
+      color: #555;
+      outline: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .in:focus {
+      border: 2px solid #6dd5ed;
+    }
+
+    .mini-cart {
+      background: white;
+      color: #2193b0;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-weight: bold;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .mini-cart:hover {
+      background: #e0f7fa;
+    }
+
+    .select-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      background: #ffffff;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin: 20px;
+      border-radius: 12px;
+    }
+
+    select {
+      padding: 10px;
+      width: 220px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 2px solid #6dd5ed;
+      background: white;
+      color: #333;
+      outline: none;
+      transition: 0.3s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    select:hover {
+      background: #e3f2fd;
+      border-color: #2193b0;
+    }
+
+    .banner {
+      width: 100%;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      background-color: #fff; /* Ensures there's a background */
+      margin-top: 20px;
+    }
+
+    .banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #0d47a1;
+      font-size: 32px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 0 40px 40px;
+      justify-items: center;
+    }
+
+    .products a {
+      text-decoration: none;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px;
+    }
+
+    .products a:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .products img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+
+    .products img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #2193b0;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h1>Vaishnavi Medical</h1>
+    <input class="in" type="text" placeholder="Search for medicine...">
+    <div class="mini-cart">
+      🛒 <span class="counter-number">0</span> Cart
+    </div>
+  </nav>
+
+  <div class="select-bar">
+    <select><option >Select Category</option><option value="text-to-voice/index.html">  Wellness</option><option>Ayurveda</option><option>Fitness</option><option>Supplements</option></select>
+    <select><option>Select Brand</option><option>Cetaphil</option><option>Neutrogena</option><option>CeraVe</option><option>Biluma</option></select>
+    <select><option>Price Range</option><option>Under ₹500</option><option>₹500-₹1000</option><option>Above ₹1000</option></select>
+    <select><option>Rating</option><option>4 Stars & above</option><option>3 Stars & above</option><option>All</option></select>
+  </div>
+
+  <div class="banner">
+    <img src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1710826285_Wellness_web_with-out_CTA.jpg" alt="Medical Banner">
+  </div>
+
+  <h1>Top Brands</h1>
+  <div class="products">
+    <a><img src="https://www.netmeds.com/images/cms/wysiwyg/brand/v2/msite/cetaphil.jpg" alt="Cetaphil">Cetaphil</a>
+    <a><img src="https://www.netmeds.com/images/cms/wysiwyg/brand/v2/msite/cerave.jpg" alt="CeraVe">CeraVe</a>
+    <a><img src="https://www.netmeds.com/images/cms/wysiwyg/brand/v2/msite/episoft.jpg" alt="Episoft">Episoft</a>
+    <a><img src="https://www.netmeds.com/images/cms/wysiwyg/brand/v2/msite/uv-doux.jpg" alt="UV Doux">UV Doux</a>
+    <a><img src="https://www.netmeds.com/images/cms/wysiwyg/brand/v2/msite/neutrogena.jpg" alt="Neutrogena">Neutrogena</a>
+  </div>
+
+  <h1>Cleansing Essentials</h1>
+  <div class="products">
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/987800/biluma_advance_skin_brightening_face_wash_100ml_357841_0_3.jpg" alt="Biluma Face Wash">Biluma Face Wash</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/1002777/minimalist_salicylic_acid_lha_02_cleanser_with_oat_extract_zinc_allantoin_100_ml_297278_0_8.jpg" alt="Minimalist Face Wash">Minimalist Face Wash</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/892331/ahaglow_advanced_face_wash_gel_200gm_119919_0_3.jpg" alt="Ahaglow Face Wash">Ahaglow Face Wash</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/1124775/cerave_foaming_cleanser_for_normal_to_oily_skin_236_ml_702545_0_1.jpg" alt="CeraVe Cleanser">CeraVe Cleanser</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/987800/biluma_advance_skin_brightening_face_wash_100ml_357841_0_3.jpg" alt="Biluma Face Wash">Biluma Face Wash</a>
+  </div>
+
+  <h1>Shampoo</h1>
+  <div class="products">
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/915833/triclenz_hair_cleanser_250_ml_118330_0_5.jpg" alt="Triclenz Hair Cleanser">Triclenz</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/362506/scalpe_plus_anti_dandruff_shampoo_75_ml_0_1.jpg" alt="Scalpe Plus Shampoo">Scalpe</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/21058/sebamed_everyday_shampoo_200ml_34081_0_1.jpg" alt="Sebamed Shampoo">Sebamed Shampoo</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/917046/scalpe_pro_daily_anti_dandruff_shampoo_100_ml_123638_0_1.jpg" alt="Scalpe Pro Shampoo">Scalpe Pro Shampoo</a>
+    <a><img src="https://www.netmeds.com/images/product-v1/150x150/411658/bioderma_node_ds_shampooing_anti_dandruff_intense_shampoo_125_ml_53321_0_3.jpg" alt="Bioderma Shampoo">Bioderma</a>
+  </div>
+
+  <footer>
+    &copy; 2025 Vaishnavi Medical | All rights reserved.
+  </footer>
+
+</body>
+</html>
